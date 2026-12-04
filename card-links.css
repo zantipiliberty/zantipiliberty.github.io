@@ -1,0 +1,3 @@
+/* Make the Home tiles behave as links (Abdo report Dec 4: tapping tiles did nothing) */
+a.card { text-decoration: none; color: inherit; display: block; cursor: pointer; }
+a.card:hover, a.card:focus-visible { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(0,0,0,0.18); }
