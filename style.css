@@ -179,6 +179,7 @@ body {
 }
 .site-footer .foot-line { opacity: .92; }
 .site-footer .foot-sub { color: var(--gold-soft); margin-top: 6px; font-size: .98rem; }
+.site-footer .foot-ai { color: var(--gold-soft); opacity: .62; margin-top: 10px; font-size: .76rem; line-height: 1.55; }
 .site-footer a { color: var(--gold-soft); text-decoration: none; }
 .site-footer a:hover { text-decoration: underline; }
 
