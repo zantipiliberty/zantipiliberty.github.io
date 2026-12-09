@@ -1,6 +1,7 @@
 /* Liberty News issue styling. Each issue carries its own cover inline; the CSS no longer supplies a default,
    so archived issues without a cover stay plain. */
 .news-cover { width: 100%; aspect-ratio: 16 / 9; background-position: center; background-size: cover; background-repeat: no-repeat; border-radius: 6px; margin: 1.2rem 0; }
+.news-cover:not([style]) { display: none; }
 .news-issue h2, .news-issue h3 { margin-top: 1.6rem; }
 .news-list { text-align: start; max-width: 46rem; margin: 1rem auto; padding-inline-start: 1.4rem; }
 .news-list li { margin-bottom: 0.9rem; line-height: 1.6; }
