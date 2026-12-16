@@ -73,7 +73,7 @@ body {
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: var(--navy) url("hero.jpg") center 30% / cover no-repeat;
+  background: var(--navy) center 30% / cover no-repeat;
 }
 .hero::after {
   content: "";
@@ -100,7 +100,7 @@ body {
   border-radius: 3px;
 }
 .page-hero {
-  background: var(--navy) url("hero.jpg") center 70% / cover no-repeat;
+  background: var(--navy) center 70% / cover no-repeat;
   position: relative;
   text-align: center;
   padding: 90px 5vw 60px;
