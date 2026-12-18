@@ -211,3 +211,6 @@ body {
 /* Issue cartoon cover: sized box for the inline background-image, hidden when archived */
 .news-cover { width: 100%; aspect-ratio: 16 / 9; background-size: cover; background-position: center; background-repeat: no-repeat; border-radius: 10px; margin: 18px 0 14px; }
 .news-cover:not([style*="background-image"]) { display: none; }
+/* Issue cartoon cover: sized box for the inline background-image, hidden when archived */
+.news-cover { width: 100%; aspect-ratio: 16 / 9; background-size: cover; background-position: center; background-repeat: no-repeat; border-radius: 10px; margin: 18px 0 14px; }
+.news-cover:not([style*="background-image"]) { display: none; }
