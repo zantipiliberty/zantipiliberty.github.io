@@ -10,6 +10,24 @@
 <link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,700&display=swap" rel="stylesheet">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Crect width='100' height='100' rx='22' fill='%2324273a'/%3E%3Ctext x='50' y='70' font-size='62' text-anchor='middle' fill='%23d4af37' font-family='Georgia,serif' font-weight='bold'%3EL%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="style.css">
+<style>
+.lg-table{width:100%;border-collapse:collapse;margin:1.2rem 0;font-size:.95rem}
+.lg-table th,.lg-table td{padding:.45rem .5rem;border-bottom:1px solid rgba(122,106,74,.25);text-align:center}
+.lg-table th{font-weight:600;color:#7a6a4a;font-size:.8rem;letter-spacing:.02em}
+.lg-table td.lg-team{text-align:start}
+.lg-results td.lg-team{width:30%}
+.lg-results td.lg-home{text-align:end}
+.lg-results th,.lg-results td{white-space:nowrap}
+.lg-score{font-variant-numeric:tabular-nums;font-weight:600;white-space:nowrap}
+.lg-day{font-size:.85rem}
+.lg-time{color:#7a6a4a;font-size:.78rem}
+.lg-n{width:2rem;color:#7a6a4a}
+.lg-pts{font-weight:700}
+.lg-num{direction:ltr;unicode-bidi:isolate}
+.lg-ar{display:block;text-align:right}
+.lg-cap{caption-side:top;text-align:start;padding:.2rem 0 .6rem;color:#7a6a4a;font-size:.82rem}
+@media(max-width:640px){.lg-table{font-size:.82rem}.lg-table th,.lg-table td{padding:.35rem .25rem}.lg-results .lg-day{display:none}}
+</style>
 </head>
 <body>
 
@@ -40,8 +58,8 @@
 <p><em>The Lib League, played at LibStadium. | ليب ليغ، تلعب في ليبستاديوم.</em></p>
   <article class="news-item">
     <h3>Lib League: Round 1, 12 and 13 December | ليب ليغ: الجولة الأولى 12 و13 دجنبر</h3>
-    <p class="ar" lang="ar">الجولة الأولى 12 و13 دجنبر فليب ستاديوم، 16 فريق. المواعيد الرسمية ديال الانطلاق غادي تعلنها إدارة الملعب هاد الأيام، والجريدة غادي تجيب النتائج. الحكم الأول: كولينا. المعلق: عصام الشوالي.</p>
-    <p>Round 1 on 12 and 13 December at LibStadium, 16 teams. Official kickoff times will be announced by the stadium management this week, and the paper will bring the results. Referee: Collina. Commentator: Essam Al-Shawali.</p>
+    <p class="ar" lang="ar">الجولة الأولى 12 و13 دجنبر فليب ستاديوم، 16 فريق. النتائج الرسمية ديال الجولة الأولى تحت، والجولة الثانية غادي تعلن مواعيدها قريب. الحكم الأول: كولينا. المعلق: عصام الشوالي.</p>
+    <p>Round 1 on 12 and 13 December at LibStadium, 16 teams. The official round 1 results are below, and round 2 kickoff times will be announced soon. Referee: Collina. Commentator: Essam Al-Shawali.</p>
     <ol>
     <li><span class="ar" lang="ar">فريق فينغر ضد فريق مورينيو (المباراة الافتتاحية)</span><br>Wenger's team vs Mourinho's team (opener)</li>
     <li><span class="ar" lang="ar">فريق غوارديولا ضد فريق كرويف</span><br>Guardiola's team vs Cruyff's team</li>
@@ -52,6 +70,53 @@
     <li><span class="ar" lang="ar">فريق ميشيلس ضد فريق رانيري</span><br>Michels' team vs Ranieri's team</li>
     <li><span class="ar" lang="ar">فريق الركراكي ضد فريق بوردالاس</span><br>Regragui's team vs Bordalas's team</li>
     </ol>
+  </article>
+  <article class="news-item" id="league-results">
+    <h3>Lib League: results, round 1 | ليب ليغ: نتائج الجولة الأولى</h3>
+    <p class="ar" lang="ar">ثمان مقابلات الجولة الأولى، 12 و13 دجنبر فليب ستاديوم. النتائج كلها مسجلة ومصادق عليها.</p>
+    <p>All eight round 1 matches, 12 and 13 December at LibStadium. Every result is recorded and signed off.</p>
+    <table class="lg-table lg-results" dir="rtl">
+      <caption class="lg-cap">الجولة 1 | Round 1</caption>
+      <thead><tr><th>#</th><th>النهار | Day</th><th>المستضيف | Home</th><th>النتيجة | Score</th><th>الضيف | Away</th></tr></thead>
+      <tbody>
+      <tr><td class="lg-n">1</td><td class="lg-day">السبت 12 دجنبر 2026<br><span class="lg-time">20:00 GMT</span></td><td class="lg-team lg-home">فريق فينغر</td><td class="lg-score lg-num">1 - 0</td><td class="lg-team">فريق مورينيو</td></tr>
+      <tr><td class="lg-n">2</td><td class="lg-day">السبت 12 دجنبر 2026<br><span class="lg-time">20:45 GMT</span></td><td class="lg-team lg-home">فريق غوارديولا</td><td class="lg-score lg-num">0 - 2</td><td class="lg-team">فريق كرويف</td></tr>
+      <tr><td class="lg-n">3</td><td class="lg-day">السبت 12 دجنبر 2026<br><span class="lg-time">21:30 GMT</span></td><td class="lg-team lg-home">فريق فيرغسون</td><td class="lg-score lg-num">4 - 1</td><td class="lg-team">فريق سيميوني</td></tr>
+      <tr><td class="lg-n">4</td><td class="lg-day">السبت 12 دجنبر 2026<br><span class="lg-time">22:15 GMT</span></td><td class="lg-team lg-home">فريق كلوب</td><td class="lg-score lg-num">4 - 3</td><td class="lg-team">فريق بيلسا</td></tr>
+      <tr><td class="lg-n">5</td><td class="lg-day">الأحد 13 دجنبر 2026<br><span class="lg-time">20:30 GMT</span></td><td class="lg-team lg-home">فريق أنشيلوتي</td><td class="lg-score lg-num">3 - 1</td><td class="lg-team">فريق زيدان</td></tr>
+      <tr><td class="lg-n">6</td><td class="lg-day">الأحد 13 دجنبر 2026<br><span class="lg-time">21:15 GMT</span></td><td class="lg-team lg-home">فريق ساكي</td><td class="lg-score lg-num">2 - 3</td><td class="lg-team">فريق كابيلو</td></tr>
+      <tr><td class="lg-n">7</td><td class="lg-day">الأحد 13 دجنبر 2026<br><span class="lg-time">22:00 GMT</span></td><td class="lg-team lg-home">فريق ميشيلس</td><td class="lg-score lg-num">0 - 1</td><td class="lg-team">فريق رانيري</td></tr>
+      <tr><td class="lg-n">8</td><td class="lg-day">الأحد 13 دجنبر 2026<br><span class="lg-time">22:45 GMT</span></td><td class="lg-team lg-home">فريق الركراكي</td><td class="lg-score lg-num">0 - 2</td><td class="lg-team">فريق بوردالاس</td></tr>
+      </tbody>
+    </table>
+  </article>
+
+  <article class="news-item" id="league-standings">
+    <h3>Lib League: standings | ليب ليغ: الترتيب</h3>
+    <p class="ar" lang="ar">الترتيب بعد الجولة الأولى: النقاط، ثم فارق الأهداف، ثم الأهداف المسجلة، ثم المواجهة المباشرة، ثم القرعة العلنية.</p>
+    <p>Standings after round 1: points, then goal difference, then goals scored, then head-to-head, then an open draw.</p>
+    <table class="lg-table lg-standings" dir="rtl">
+      <caption class="lg-cap"><span class="lg-ar" lang="ar" dir="rtl">النقاط: فوز 3، تعادل 1، خسارة 0</span><br>Points: win 3, draw 1, loss 0</caption>
+      <thead><tr><th>#</th><th>الفريق | Team</th><th>لعب | P</th><th>ف | W</th><th>ت | D</th><th>خ | L</th><th>له | GF</th><th>عليه | GA</th><th>الفارق | GD</th><th>نقاط | Pts</th></tr></thead>
+      <tbody>
+      <tr><td class="lg-n">1</td><td class="lg-team">فريق فيرغسون</td><td class="lg-num">1</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">4</td><td class="lg-num">1</td><td class="lg-num">3</td><td class="lg-pts lg-num">3</td></tr>
+      <tr><td class="lg-n">2</td><td class="lg-team">فريق أنشيلوتي</td><td class="lg-num">1</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">3</td><td class="lg-num">1</td><td class="lg-num">2</td><td class="lg-pts lg-num">3</td></tr>
+      <tr><td class="lg-n">3</td><td class="lg-team">فريق كرويف</td><td class="lg-num">1</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">2</td><td class="lg-num">0</td><td class="lg-num">2</td><td class="lg-pts lg-num">3</td></tr>
+      <tr><td class="lg-n">4</td><td class="lg-team">فريق بوردالاس</td><td class="lg-num">1</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">2</td><td class="lg-num">0</td><td class="lg-num">2</td><td class="lg-pts lg-num">3</td></tr>
+      <tr><td class="lg-n">5</td><td class="lg-team">فريق كلوب</td><td class="lg-num">1</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">4</td><td class="lg-num">3</td><td class="lg-num">1</td><td class="lg-pts lg-num">3</td></tr>
+      <tr><td class="lg-n">6</td><td class="lg-team">فريق كابيلو</td><td class="lg-num">1</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">3</td><td class="lg-num">2</td><td class="lg-num">1</td><td class="lg-pts lg-num">3</td></tr>
+      <tr><td class="lg-n">7</td><td class="lg-team">فريق رانيري</td><td class="lg-num">1</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-pts lg-num">3</td></tr>
+      <tr><td class="lg-n">8</td><td class="lg-team">فريق فينغر</td><td class="lg-num">1</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-pts lg-num">3</td></tr>
+      <tr><td class="lg-n">9</td><td class="lg-team">فريق بيلسا</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">3</td><td class="lg-num">4</td><td class="lg-num">-1</td><td class="lg-pts lg-num">0</td></tr>
+      <tr><td class="lg-n">10</td><td class="lg-team">فريق ساكي</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">2</td><td class="lg-num">3</td><td class="lg-num">-1</td><td class="lg-pts lg-num">0</td></tr>
+      <tr><td class="lg-n">11</td><td class="lg-team">فريق مورينيو</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">-1</td><td class="lg-pts lg-num">0</td></tr>
+      <tr><td class="lg-n">12</td><td class="lg-team">فريق ميشيلس</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">-1</td><td class="lg-pts lg-num">0</td></tr>
+      <tr><td class="lg-n">13</td><td class="lg-team">فريق زيدان</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">1</td><td class="lg-num">3</td><td class="lg-num">-2</td><td class="lg-pts lg-num">0</td></tr>
+      <tr><td class="lg-n">14</td><td class="lg-team">فريق الركراكي</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">2</td><td class="lg-num">-2</td><td class="lg-pts lg-num">0</td></tr>
+      <tr><td class="lg-n">15</td><td class="lg-team">فريق غوارديولا</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">2</td><td class="lg-num">-2</td><td class="lg-pts lg-num">0</td></tr>
+      <tr><td class="lg-n">16</td><td class="lg-team">فريق سيميوني</td><td class="lg-num">1</td><td class="lg-num">0</td><td class="lg-num">0</td><td class="lg-num">1</td><td class="lg-num">1</td><td class="lg-num">4</td><td class="lg-num">-3</td><td class="lg-pts lg-num">0</td></tr>
+      </tbody>
+    </table>
   </article>
 <hr class="rule">
 <h2>From the real world | من العالم الحقيقي</h2>
