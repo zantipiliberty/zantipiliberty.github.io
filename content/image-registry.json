@@ -1,0 +1,28 @@
+{
+  "assets": [
+    {
+      "sha256": "e52e641694556a949c25ce205539476f45831662dcb7243c47c69dbf2faddfaa",
+      "page": "citizens.html",
+      "label": "card-07-holmes",
+      "w": 487,
+      "h": 500,
+      "bytes": 90404,
+      "author": "Pamela Colman Smith (1878-1951), 1900",
+      "licence": "Public domain",
+      "source_url": "https://commons.wikimedia.org/wiki/File:William_Gillette_as_Sherlock_Holmes.jpg",
+      "note": "WEBP re-encode of the Commons original (same 487x500); the source JPEG sha1 c4b78d578bfc7395aa576503748dd7b1208338a4 equals the Commons sha1"
+    },
+    {
+      "sha256": "ee99da379b9f013f9f5077df016ee6a7f53544dd44144a6c43ee31d9e855bc22",
+      "page": "news.html",
+      "label": "issue-12-cover",
+      "w": 1000,
+      "h": 562,
+      "bytes": 76954,
+      "author": "Liberty News (in-house image)",
+      "licence": "إنتاج ليبرتي، بلا أصل خارجي، بلا رخصة خارجية",
+      "source_url": null,
+      "note": "WEBP re-encode of our own PNG 1672x940 (sha256 0f128aef1bcdb330b3f1cd2d8562d824e2cd72adbc4cbd2f534b8266114efe78)"
+    }
+  ]
+}
