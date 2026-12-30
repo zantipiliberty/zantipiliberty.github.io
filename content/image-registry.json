@@ -1,6 +1,30 @@
 {
   "assets": [
     {
+      "sha256": "0de6da2dd92ce58879ebabfb593a4686cae04d993248cc94bf9a244c07d1d706",
+      "page": "news.html",
+      "label": "issue-13-cover",
+      "w": 1000,
+      "h": 562,
+      "bytes": 146340,
+      "author": "Liberty News (in-house image)",
+      "licence": "إنتاج ليبرتي، بلا أصل خارجي، بلا رخصة خارجية",
+      "source_url": null,
+      "note": "WEBP re-encode of our own PNG 1672x941 (sha256 5c1c7080ff4425077893fe5c6c99bb29eb2df210d09d7c4e7679b749a84ec7c4)"
+    },
+    {
+      "sha256": "1d654e97380665c3a502f04ca90c3346e9d323f54c42158bc1e6cafb9b493032",
+      "page": "citizens.html",
+      "label": "card-08-kaguya",
+      "w": 560,
+      "h": 700,
+      "bytes": 89540,
+      "author": "Liberty News (in-house image)",
+      "licence": "إنتاج ليبرتي، بلا أصل خارجي، بلا رخصة خارجية",
+      "source_url": null,
+      "note": "WEBP re-encode of our own PNG 1122x1402 (sha256 20380eb2fe592f4aa580648abc80a4d33b3d3236315fc2101b7f0b43b83d84f0)"
+    },
+    {
       "sha256": "e52e641694556a949c25ce205539476f45831662dcb7243c47c69dbf2faddfaa",
       "page": "citizens.html",
       "label": "card-07-holmes",
